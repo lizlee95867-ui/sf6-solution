@@ -4,7 +4,7 @@ import Logo from "@/public/logo.svg";
 import { siteConfig } from "@/site.config";
 
 const columns = [
-  { title: "Our offer", links: [["Products", "/products"], ["Solutions", "/projects"], ["Services", "/contact"], ["Support", "/contact"], ["Knowledge", "/posts"]] },
+  { title: "Our offer", links: [["Products", "/products"], ["Solutions", "/projects"], ["Services", "/support-service"], ["Support", "/support-service"], ["Knowledge", "/posts"]] },
   { title: "About us", links: [["Company", "/about"], ["Projects", "/projects"], ["SF6 calculator", "/sf6-calculator"], ["Contact", "/contact"]] },
   { title: "Products", links: [["Gas analysis", "/products/sf6-gas-analyzer"], ["Gas handling", "/products/sf6-service-carts"], ["Leak detection", "/products/sf6-leak-detector"], ["Regeneration", "/products/sf6-regeneration-system"]] },
 ];

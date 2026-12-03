@@ -18,7 +18,7 @@ const categories = categoryOrder.map((name) => ({
 
 const productHref = (item: { href: string }) => item.href;
 
-const navLinks = [["Solutions", "/projects"], ["Services", "/contact"], ["Support", "/contact"], ["Company", "/about"], ["Knowledge", "/posts"]];
+const navLinks = [["Solutions", "/projects"], ["Services", "/support-service"], ["Support", "/support-service"], ["Company", "/about"], ["Knowledge", "/posts"]];
 
 export function Nav({ className = "", id }: { className?: string; children?: React.ReactNode; id?: string }) {
   const [megaOpen, setMegaOpen] = useState(false);

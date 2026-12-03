@@ -23,7 +23,7 @@ const products = [
 const services = [
   { title: "Product Sales & Leasing", description: "Flexible equipment supply and rental programs for planned maintenance and urgent field projects.", image: "/pics/home/sf6-product-sales-and-leasing.webp", href: "/products", className: "lg:col-span-4 lg:row-span-1" },
   { title: "On-line Monitoring Instrumentation", description: "Continuous condition visibility for safer substations, GIS rooms and critical assets.", image: "/pics/home/online-sf6-monitoring-instrumentation.webp", href: "/products/sf6-room-monitor", className: "lg:col-span-4 lg:row-span-1" },
-  { title: "Reconditioning Service", description: "Professional recovery and treatment that returns contaminated gas to reusable quality.", image: "/pics/home/sf6-gas-reconditioning-service.webp", href: "/contact", className: "lg:col-span-4 lg:row-span-2" },
+  { title: "Reconditioning Service", description: "Professional recovery and treatment that returns contaminated gas to reusable quality.", image: "/pics/home/sf6-gas-reconditioning-service.webp", href: "/support-service#gas-purification", className: "lg:col-span-4 lg:row-span-2" },
   { title: "SF6 Reuse & Regeneration", description: "Closed-loop solutions that reduce gas loss, operating cost and environmental impact.", image: "/pics/home/sf6-gas-reuse-and-regeneration.webp", href: "/products/sf6-regeneration-system", className: "lg:col-span-4 lg:row-span-1" },
   { title: "Intelligent Sensor", description: "Connected sensing for dependable gas density, pressure and environmental monitoring.", image: "/pics/home/intelligent-sf6-sensor.webp", href: "/products/sf6-room-monitor", className: "lg:col-span-4 lg:row-span-1" },
 ];
