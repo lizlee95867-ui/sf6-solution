@@ -129,10 +129,12 @@ export default function ProductContent() {
                 <Image
                   src={activeImage.src}
                   alt={activeImage.alt}
-                  fill
-                  priority
+                  width={1000}
+                  height={1000}
+                  loading="eager"
+                  preload
                   sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="object-cover"
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div className="grid grid-cols-3 gap-2 sm:gap-4">
@@ -152,9 +154,10 @@ export default function ProductContent() {
                     <Image
                       src={img.src}
                       alt={img.alt}
-                      fill
+                      width={320}
+                      height={320}
                       sizes="(min-width: 1024px) 16vw, 33vw"
-                      className="object-cover"
+                      className="h-full w-full object-cover"
                     />
                     <span className="sr-only">
                       {activeImageIndex === index ? "Current selected image" : "Select this image"}
@@ -361,24 +364,28 @@ export default function ProductContent() {
                     
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                        <label htmlFor="inquiry-sf6-regeneration-system-name" className="block text-sm font-medium text-gray-700 mb-1">
                           Your Name <span className="text-red-500">*</span>
                         </label>
                         <input
+                          id="inquiry-sf6-regeneration-system-name"
                           type="text"
                           name="name"
+                          autoComplete="name"
                           required
                           className="w-full rounded-md border border-gray-300 px-3 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-blue-500"
                           placeholder="Your name"
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                        <label htmlFor="inquiry-sf6-regeneration-system-email" className="block text-sm font-medium text-gray-700 mb-1">
                           Email <span className="text-red-500">*</span>
                         </label>
                         <input
+                          id="inquiry-sf6-regeneration-system-email"
                           type="email"
                           name="email"
+                          autoComplete="email"
                           required
                           className="w-full rounded-md border border-gray-300 px-3 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-blue-500"
                           placeholder="Your email"
@@ -386,10 +393,11 @@ export default function ProductContent() {
                       </div>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1">
+                      <label htmlFor="inquiry-sf6-regeneration-system-content" className="block text-sm font-medium text-gray-700 mb-1">
                         Message <span className="text-red-500">*</span>
                       </label>
                       <textarea
+                        id="inquiry-sf6-regeneration-system-content"
                         name="content"
                         required
                         rows={4}
@@ -447,9 +455,10 @@ export default function ProductContent() {
                       <Image
                         src={related.image}
                         alt={related.name}
-                        fill
+                        width={800}
+                        height={450}
                         sizes="(min-width: 768px) 33vw, 100vw"
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                     </div>
                     <div className="p-4 sm:p-5">

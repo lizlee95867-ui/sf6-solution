@@ -38,7 +38,7 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/projects">Projects</BreadcrumbLink>
+                <BreadcrumbLink href="/solutions#by-customer">Solutions</BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -79,7 +79,8 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
               width={1200}
               height={800}
               className="h-full w-full object-cover"
-              priority
+              loading="eager"
+              preload
             />
           </div>
         </div>

@@ -15,6 +15,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/about",
     "/contact",
     "/support-service",
+    "/solutions",
+    "/solutions/underground-gis",
+    "/solutions/offshore-substations",
+    "/solutions/cold-climate-substations",
+    "/solutions/sf6-cylinder-storage",
     "/sf6-calculator",
     "/products",
     "/products/mobile-sf6-vacuum-pump-unit",
@@ -26,7 +31,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/products/sf6-regeneration-system",
     "/products/sf6-room-monitor",
     "/products/sf6-service-carts",
-    "/projects",
     "/projects/sf6-gas-handling-for-underground-substation",
     "/projects/sf6-use-for-gas-insulated-switchgear-manufacturers",
     "/projects/ultra-high-voltage-sf6-handling-equipment",
@@ -40,6 +44,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/about": "2026-05-10",
     "/contact": "2026-05-10",
     "/support-service": "2026-11-13",
+    "/solutions": "2026-12-04",
+    "/solutions/underground-gis": "2026-12-04",
+    "/solutions/offshore-substations": "2026-12-04",
+    "/solutions/cold-climate-substations": "2026-12-04",
+    "/solutions/sf6-cylinder-storage": "2026-12-04",
     "/sf6-calculator": "2026-06-09",
     "/products": "2026-05-10",
     "/products/mobile-sf6-vacuum-pump-unit": "2026-05-10",
@@ -51,7 +60,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/products/sf6-regeneration-system": "2026-05-10",
     "/products/sf6-room-monitor": "2026-05-10",
     "/products/sf6-service-carts": "2026-05-10",
-    "/projects": "2026-05-10",
     "/projects/sf6-gas-handling-for-underground-substation": "2026-05-10",
     "/projects/sf6-use-for-gas-insulated-switchgear-manufacturers": "2026-05-10",
     "/projects/ultra-high-voltage-sf6-handling-equipment": "2026-05-10",
@@ -71,7 +79,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority:
       path === "/"
         ? 1
-        : path === "/products" || path === "/projects"
+        : path === "/products" || path === "/solutions"
           ? 0.9
           : path.startsWith("/products/")
             ? 0.8

@@ -106,8 +106,8 @@ export default function ProjectContent() {
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Projects",
-                "item": `${siteConfig.site_domain}/projects`
+                "name": "Solutions",
+                "item": `${siteConfig.site_domain}/solutions`
               },
               {
                 "@type": "ListItem",
@@ -130,7 +130,7 @@ export default function ProjectContent() {
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/projects">Projects</BreadcrumbLink>
+                <BreadcrumbLink href="/solutions#by-customer">Solutions</BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -151,10 +151,12 @@ export default function ProjectContent() {
                 <Image
                   src={project.images[0].src}
                   alt={project.images[0].alt}
-                  fill
-                  priority
+                  width={800}
+                  height={800}
+                  loading="eager"
+                  preload
                   sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="object-cover"
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div className="grid grid-cols-2 gap-4">
@@ -163,9 +165,10 @@ export default function ProjectContent() {
                     <Image
                       src={img.src}
                       alt={img.alt}
-                      fill
+                      width={400}
+                      height={400}
                       sizes="(min-width: 1024px) 25vw, 50vw"
-                      className="object-cover"
+                      className="h-full w-full object-cover"
                     />
                   </div>
                 ))}
@@ -390,24 +393,28 @@ export default function ProjectContent() {
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                        <label htmlFor="project-inquiry-name" className="block text-sm font-medium text-gray-700 mb-1">
                           Your Name <span className="text-red-500">*</span>
                         </label>
                         <input
+                          id="project-inquiry-name"
                           type="text"
                           name="name"
+                          autoComplete="name"
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                           placeholder="Your name"
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                        <label htmlFor="project-inquiry-email" className="block text-sm font-medium text-gray-700 mb-1">
                           Email <span className="text-red-500">*</span>
                         </label>
                         <input
+                          id="project-inquiry-email"
                           type="email"
                           name="email"
+                          autoComplete="email"
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                           placeholder="Your email"
@@ -415,10 +422,11 @@ export default function ProjectContent() {
                       </div>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1">
+                      <label htmlFor="project-inquiry-content" className="block text-sm font-medium text-gray-700 mb-1">
                         Message <span className="text-red-500">*</span>
                       </label>
                       <textarea
+                        id="project-inquiry-content"
                         name="content"
                         required
                         rows={4}

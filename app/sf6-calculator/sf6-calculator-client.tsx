@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import Link from "next/link";
 import { Calculator, Droplets, Gauge, Ruler, ShieldAlert, Timer } from "lucide-react";
 
@@ -201,13 +201,16 @@ function Field({
   suffix?: string;
   step?: string;
 }) {
+  const inputId = useId();
   return (
-    <label className="block">
+    <label htmlFor={inputId} className="block">
       <span className="mb-2 block text-sm font-medium text-slate-700">{label}</span>
       <div className="flex overflow-hidden rounded-md border border-slate-300 bg-white focus-within:border-blue-700 focus-within:ring-2 focus-within:ring-blue-100">
         <input
+          id={inputId}
           type="number"
           step={step}
+          autoComplete="off"
           value={value}
           onChange={(event) => onChange(event.target.value)}
           className="min-h-11 w-full min-w-0 px-3 text-sm outline-none"

@@ -7,6 +7,7 @@ export type ProductSingle = {
   tag: string;
   description: string;
   images: string[];
+  imageLabels?: string[];
   keySpecifications: [string, string][];
   specifications: [string, string][];
   applications: string[];

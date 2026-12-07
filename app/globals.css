@@ -136,6 +136,10 @@
         @apply border-border;
     }
 
+    html, body {
+        overflow-x: clip;
+    }
+
     body {
         @apply bg-background text-foreground;
         font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;

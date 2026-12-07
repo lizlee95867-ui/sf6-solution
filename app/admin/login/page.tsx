@@ -43,12 +43,15 @@ const LoginPage = () => {
           <CardContent>
             <form onSubmit={onSubmit} className="space-y-4">
               <div>
-                <Label className="flex items-center gap-2">
+                <Label htmlFor="admin-login-username" className="flex items-center gap-2">
                   <User size={16} />
                   Username
                 </Label>
                 <Input
+                  id="admin-login-username"
+                  name="username"
                   type="text"
+                  autoComplete="username"
                   placeholder="Enter your username"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
@@ -57,13 +60,16 @@ const LoginPage = () => {
               </div>
 
               <div>
-                <Label className="flex items-center gap-2">
+                <Label htmlFor="admin-login-password" className="flex items-center gap-2">
                   <Lock size={16} />
                   Password
                 </Label>
                 <div className="relative">
                   <Input
+                    id="admin-login-password"
+                    name="password"
                     type={showPassword ? 'text' : 'password'}
+                    autoComplete="current-password"
                     placeholder="Enter your password"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
@@ -71,6 +77,7 @@ const LoginPage = () => {
                   />
                   <button
                     type="button"
+                    aria-label={showPassword ? 'Hide password' : 'Show password'}
                     className="absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600"
                     onClick={() => setShowPassword(!showPassword)}
                   >

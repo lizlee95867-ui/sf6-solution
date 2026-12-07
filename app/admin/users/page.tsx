@@ -78,7 +78,7 @@ const UsersPage = () => {
                             <FormItem>
                               <FormLabel>Username</FormLabel>
                               <FormControl>
-                                <Input placeholder="Enter username" {...field} />
+                                <Input autoComplete="username" placeholder="Enter username" {...field} />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -92,7 +92,7 @@ const UsersPage = () => {
                             <FormItem>
                               <FormLabel>Email</FormLabel>
                               <FormControl>
-                                <Input type="email" placeholder="Enter email" {...field} />
+                                <Input type="email" autoComplete="email" placeholder="Enter email" {...field} />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -125,7 +125,7 @@ const UsersPage = () => {
                             <FormItem>
                               <FormLabel>Password {editingUser ? '(Leave blank to keep current)' : ''}</FormLabel>
                               <FormControl>
-                                <Input type="password" placeholder="Enter password" {...field} />
+                                <Input type="password" autoComplete="new-password" placeholder="Enter password" {...field} />
                               </FormControl>
                               <FormMessage />
                             </FormItem>

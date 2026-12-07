@@ -8,8 +8,9 @@
     "tag": "Independent Gas Paths · Direct Sampling",
     "description": "Portable analyzer for SF6 purity, moisture and decomposition-gas measurement in GIS and switchgear.",
     "images": [
-      "/pics/products/single/la912-high-accuracy-sf6-gas-analyzer/la912-high-accuracy-sf6-gas-analyzer-1.webp",
-      "/pics/products/single/la912-high-accuracy-sf6-gas-analyzer/la912-high-accuracy-sf6-gas-analyzer-2.webp"
+      "/pics/products/single/la912-high-accuracy-sf6-gas-analyzer/la912-high-accuracy-sf6-gas-analyzer-front-view.webp",
+      "/pics/products/single/la912-high-accuracy-sf6-gas-analyzer/la912-high-accuracy-sf6-gas-analyzer-front-right-angle-view.webp",
+      "/pics/products/single/la912-high-accuracy-sf6-gas-analyzer/la912-high-accuracy-sf6-gas-analyzer-front-left-angle-view.webp"
     ],
     "keySpecifications": [
       [
@@ -157,6 +158,11 @@
         "Is the LA912 suitable for repeated field measurements on different GIS compartments?",
         "Yes. The analyzer is designed for portable field testing, with real-time display, internal data storage and file-management functions. For repeated measurements, operators should also consider how the sampled SF6 will be handled because this version does not include automatic pump-back."
       ]
+    ],
+    "imageLabels": [
+      "Front View",
+      "Front-Right Angle View",
+      "Front-Left Angle View"
     ]
   },
   {
@@ -168,8 +174,10 @@
     "tag": "Zero-emission Sampling · Pump-back System",
     "description": "Multi-parameter gas analysis with sample gas return",
     "images": [
-      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-1.webp",
-      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-2.webp"
+      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-open-case-three-quarter-view.webp",
+      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-open-case-left-angle-view.webp",
+      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-open-case-front-view.webp",
+      "/pics/products/single/la913-sf6-gas-analyzer-with-pump-back-system/la913-sf6-gas-analyzer-with-pump-back-system-closed-trolley-case-view.webp"
     ],
     "keySpecifications": [
       [
@@ -311,6 +319,12 @@
         "How does the automatic measurement know when the test is complete?",
         "After one-touch start, the analyzer continues measuring until the readings meet the selected stability criteria. The results are then locked automatically, reducing the need for the operator to decide manually when the values are stable enough to record."
       ]
+    ],
+    "imageLabels": [
+      "Open Case Three-Quarter View",
+      "Open Case Left-Angle View",
+      "Open Case Front View",
+      "Closed Trolley Case View"
     ]
   },
   {
@@ -322,8 +336,10 @@
     "tag": "Advanced Connectivity · Digital Access",
     "description": "Multi-parameter SF6 analysis with flexible testing and connected data access.",
     "images": [
-      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-1.webp",
-      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-2.webp"
+      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-front-right-angle-view.webp",
+      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-side-port-view.webp",
+      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-front-panel-view.webp",
+      "/pics/products/single/la915-smart-sf6-gas-analyzer/la915-smart-sf6-gas-analyzer-front-stand-tilted-view.webp"
     ],
     "keySpecifications": [
       [
@@ -449,6 +465,12 @@
         "Can the LA915 still be used if there is no network connection on site?",
         "Yes. Gas measurement does not depend on a network connection. The analyzer can be operated locally using the touchscreen and rotary control, while measurement data can be stored in the instrument and exported later through USB."
       ]
+    ],
+    "imageLabels": [
+      "Front-Right Angle View",
+      "Side Port View",
+      "Front Panel View",
+      "Front Stand-Tilted View"
     ]
   },
   {
@@ -460,8 +482,8 @@
     "tag": "Pressure Control · Clean Filling",
     "description": "Controlled SF6 transfer from gas cylinders to gas compartments for field service.",
     "images": [
-      "/pics/products/single/lk-jfp-sf6-filling-and-pressure-control-set/lk-jfp-sf6-filling-and-pressure-control-set-1.webp",
-      "/pics/products/single/lk-jfp-sf6-filling-and-pressure-control-set/lk-jfp-sf6-filling-and-pressure-control-set-2.webp"
+      "/pics/products/single/lk-jfp-sf6-filling-and-pressure-control-set/lk-jfp-sf6-filling-and-pressure-control-set-pressure-regulator-assembly-view.webp",
+      "/pics/products/single/lk-jfp-sf6-filling-and-pressure-control-set/lk-jfp-sf6-filling-and-pressure-control-set-high-pressure-filling-hose-view.webp"
     ],
     "keySpecifications": [
       [
@@ -532,6 +554,10 @@
         "Can the LK JFP recover SF6 from the equipment?",
         "No. The LK JFP is intended for controlled filling and refilling from gas cylinders to gas compartments. SF6 recovery and evacuation require a dedicated gas handling unit."
       ]
+    ],
+    "imageLabels": [
+      "Pressure Regulator Assembly View",
+      "High-Pressure Filling Hose View"
     ]
   },
   {
@@ -543,8 +569,10 @@
     "tag": "7-Level Sensitivity · Progressive Alarm",
     "description": "Portable detector for tracing SF6 leaks around switchgear, joints and sealing points.",
     "images": [
-      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-1.webp",
-      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-2.webp"
+      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-front-view.webp",
+      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-front-left-angle-view.webp",
+      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-three-quarter-angle-view.webp",
+      "/pics/products/single/ll31-refrigerant-leak-detector/ll31-refrigerant-leak-detector-bottom-up-perspective-view.webp"
     ],
     "keySpecifications": [
       [
@@ -658,6 +686,12 @@
         "Is the LL31 suitable for routine GIS and circuit-breaker inspections?",
         "Yes. It is intended for field leak inspection of SF6 electrical equipment and is especially useful for checking joints, seals and other suspected leakage locations during routine maintenance."
       ]
+    ],
+    "imageLabels": [
+      "Front View",
+      "Front-Left Angle View",
+      "Three-Quarter Angle View",
+      "Bottom-Up Perspective View"
     ]
   },
   {
@@ -669,8 +703,11 @@
     "tag": "0.1 ppm · Quantitative · Fast Response",
     "description": "Portable NDIR leak detector for locating and quantifying small SF₆ leaks in gas-insulated equipment.",
     "images": [
-      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-1.webp",
-      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-2.webp"
+      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-three-quarter-front-view.webp",
+      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-front-view.webp",
+      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-rear-view.webp",
+      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-left-side-profile-view.webp",
+      "/pics/products/single/ll32-sf6-infrared-leak-detector/ll32-sf6-infrared-leak-detector-right-side-profile-view.webp"
     ],
     "keySpecifications": [
       [
@@ -786,6 +823,13 @@
         "Can the LL32 be used after an SF6 leak has been repaired?",
         "Yes. After repair, seal replacement or other gas-handling work, the LL32 can be used to recheck the repaired area and surrounding connections. Real-time concentration readings and quantitative leak values help technicians verify whether leakage is still present."
       ]
+    ],
+    "imageLabels": [
+      "Three-Quarter Front View",
+      "Front View",
+      "Rear View",
+      "Left-Side Profile View",
+      "Right-Side Profile View"
     ]
   },
   {
@@ -797,8 +841,10 @@
     "tag": "Infrared Sensing · Multi-Refrigerant",
     "description": "Handheld infrared leak detector for locating refrigerant leaks in HVAC/R systems.",
     "images": [
-      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-1.webp",
-      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-2.webp"
+      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-front-view.webp",
+      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-front-right-angle-view.webp",
+      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-front-left-angle-view.webp",
+      "/pics/products/single/ll33-infrared-refrigerant-leak-detector/ll33-infrared-refrigerant-leak-detector-side-profile-view.webp"
     ],
     "keySpecifications": [
       [
@@ -920,6 +966,12 @@
         "How often does the infrared sensor need to be replaced?",
         "The infrared sensor is specified with a service life of up to 10 years, reducing the need for frequent sensor replacement during normal use."
       ]
+    ],
+    "imageLabels": [
+      "Front View",
+      "Front-Right Angle View",
+      "Front-Left Angle View",
+      "Side Profile View"
     ]
   },
   {
@@ -931,8 +983,9 @@
     "tag": "Dual-wavelength NDIR · Remote Monitoring",
     "description": "Fixed monitor for continuous SF6, O2, temperature and humidity monitoring in GIS and switchgear rooms.",
     "images": [
-      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-1.webp",
-      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-2.webp"
+      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-view.webp",
+      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-left-angle-view.webp",
+      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-right-angle-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1070,6 +1123,11 @@
         "Can the LL34 be used as part of a multi-point room monitoring system?",
         "Yes. The LL34 is suitable for fixed monitoring at multiple locations within an SF6 equipment area. Communication interfaces allow individual monitoring points to be connected to a central system for remote supervision."
       ]
+    ],
+    "imageLabels": [
+      "Front View",
+      "Front-Left Angle View",
+      "Front-Right Angle View"
     ]
   },
   {
@@ -1081,8 +1139,11 @@
     "tag": "Oil-free Recovery · PLC Control",
     "description": "Compact SF6 handling for routine recovery, evacuation and refilling.",
     "images": [
-      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-1.webp",
-      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-2.webp"
+      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-front-left-three-quarter-view.webp",
+      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-front-control-panel-view.webp",
+      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-left-side-view.webp",
+      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-rear-view.webp",
+      "/pics/products/single/lr051-compact-sf6-service-unit/lr051-compact-sf6-service-unit-right-side-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1188,6 +1249,13 @@
         "What should I confirm before selecting the LR151?",
         "Before selection, confirm the SF6 quantity to be handled, equipment operating pressure, required recovery endpoint and evacuation level, expected recovery/evacuation time, storage method and required storage volume, and the connections used on the equipment and storage vessel. These details help determine whether the RF-151’s 15 m³/h oil-free compressor, 64 m³/h vacuum pump and 300–1,000 L storage configuration are suitable for the job."
       ]
+    ],
+    "imageLabels": [
+      "Front-Left Three-Quarter View",
+      "Front Control Panel View",
+      "Left Side View",
+      "Rear View",
+      "Right Side View"
     ]
   },
   {
@@ -1199,8 +1267,10 @@
     "tag": "Gas/Liquid Transfer · Gas Storage",
     "description": "SF6 handling and storage for medium- and high-voltage equipment maintenance.",
     "images": [
-      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-1.webp",
-      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-2.webp"
+      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-front-right-three-quarter-view.webp",
+      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-right-side-view.webp",
+      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-front-control-panel-view.webp",
+      "/pics/products/single/lr151-mv-hv-sf6-gas-handling-unit/lr151-mv-hv-sf6-gas-handling-unit-left-side-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1320,6 +1390,12 @@
         "Can the LR151 evacuate the equipment, pipelines and storage vessels before filling?",
         "Yes. The system can evacuate gas compartments, connecting pipelines and external storage vessels as part of the service process."
       ]
+    ],
+    "imageLabels": [
+      "Front-Right Three-Quarter View",
+      "Right Side View",
+      "Front Control Panel View",
+      "Left Side View"
     ]
   },
   {
@@ -1331,8 +1407,11 @@
     "tag": "Negative-pressure Recovery · High-Flow Evacuation",
     "description": "Large-volume SF6 handling for recovery, evacuation, storage and refilling.",
     "images": [
-      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-1.webp",
-      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-2.webp"
+      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-front-left-three-quarter-view.webp",
+      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-rear-left-three-quarter-view.webp",
+      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-right-side-view.webp",
+      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-front-control-panel-view.webp",
+      "/pics/products/single/lr391-high-capacity-sf6-gas-handling-unit/lr391-high-capacity-sf6-gas-handling-unit-front-right-three-quarter-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1441,6 +1520,13 @@
         "When should I choose the LR391 instead of the LR151?",
         "Choose the LR391 when the job involves larger SF6 quantities and requires higher recovery and negative-pressure recovery capacity. The RF-151 is more suited to medium-capacity maintenance and flexible external storage, while the LR391 is intended for larger GIS service operations and higher gas-handling demand."
       ]
+    ],
+    "imageLabels": [
+      "Front-Left Three-Quarter View",
+      "Rear-Left Three-Quarter View",
+      "Right Side View",
+      "Front Control Panel View",
+      "Front-Right Three-Quarter View"
     ]
   },
   {
@@ -1452,8 +1538,10 @@
     "tag": "Rectification · Quality Control",
     "description": "Centralized treatment of recovered SF6 for purification, quality verification and reuse preparation.",
     "images": [
-      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-1.webp",
-      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-2.webp"
+      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-full-system-front-left-view.webp",
+      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-full-system-front-view.webp",
+      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-full-system-right-angle-view.webp",
+      "/pics/products/single/lt101j-centralized-sf6-recovery-and-treatment-system/lt101j-centralized-sf6-recovery-and-treatment-system-full-system-three-quarter-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1582,6 +1670,12 @@
         "How is the treatment process monitored and controlled?",
         "The LT101J uses PLC control with touchscreen operation and remote real-time monitoring. Operators can view the main process parameters from a centralized control interface during treatment."
       ]
+    ],
+    "imageLabels": [
+      "Full System Front-Left View",
+      "Full System Front View",
+      "Full System Right-Angle View",
+      "Full System Three-Quarter View"
     ]
   },
   {
@@ -1593,8 +1687,11 @@
     "tag": "Rectification · Reuse",
     "description": "SF6 recovery and dual-column rectification for gas purification and reuse.",
     "images": [
-      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-1.webp",
-      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-2.webp"
+      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-front-left-three-quarter-view.webp",
+      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-right-end-view.webp",
+      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-left-end-view.webp",
+      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-front-side-view.webp",
+      "/pics/products/single/lt300j-sf6-recovery-and-rectification-system/lt300j-sf6-recovery-and-rectification-system-rear-side-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1714,6 +1811,13 @@
         "Can the purified SF6 be returned directly to the equipment?",
         "The LT300J can refill treated SF6 back into the equipment, but gas quality should be verified before return to service. Purification performance and the applicable gas-quality requirements should both be considered before reuse."
       ]
+    ],
+    "imageLabels": [
+      "Front-Left Three-Quarter View",
+      "Right End View",
+      "Left End View",
+      "Front Side View",
+      "Rear Side View"
     ]
   },
   {
@@ -1725,8 +1829,10 @@
     "tag": "Multi-cylinder Filling · Wireless Control",
     "description": "Full-process SF6 handling for 1000 kV GIS installation and maintenance.",
     "images": [
-      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-1.webp",
-      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-2.webp"
+      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-left-three-quarter-view.webp",
+      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-side-profile-view.webp",
+      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-front-left-three-quarter-view.webp",
+      "/pics/products/single/lt1000-uhv-gis-sf6-gas-handling-system/lt1000-uhv-gis-sf6-gas-handling-system-rear-left-three-quarter-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1834,6 +1940,12 @@
         "How does the LT1000 support deployment at a large project site?",
         "The system includes self-propelled movement, self-loading and unloading functions, together with an integrated 1.5 t lifting system for tools and auxiliary equipment. These functions reduce the amount of separate handling equipment required during site deployment."
       ]
+    ],
+    "imageLabels": [
+      "Left Three-Quarter View",
+      "Side Profile View",
+      "Front-Left Three-Quarter View",
+      "Rear-Left Three-Quarter View"
     ]
   },
   {
@@ -1845,8 +1957,10 @@
     "tag": "Full-process Handling · Remote Control",
     "description": "Mobile full-process SF6 handling for large GIS and GIL project sites.",
     "images": [
-      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-1.webp",
-      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-2.webp"
+      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-side-deployed-view.webp",
+      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-rear-three-quarter-deployed-view.webp",
+      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-front-left-deployed-view.webp",
+      "/pics/products/single/lt1001-mobile-integrated-mobile-sf6-service-workstation/lt1001-mobile-integrated-mobile-sf6-service-workstation-full-profile-view.webp"
     ],
     "keySpecifications": [
       [
@@ -1956,6 +2070,12 @@
         "How are the different SF6 handling processes monitored during a large project?",
         "The LT1001 uses a digital control system with local and remote access to operating parameters. This allows the main recovery, evacuation, storage, treatment and filling processes to be monitored from a centralized control interface."
       ]
+    ],
+    "imageLabels": [
+      "Side Deployed View",
+      "Rear Three-Quarter Deployed View",
+      "Front-Left Deployed View",
+      "Full Profile View"
     ]
   }
 ]

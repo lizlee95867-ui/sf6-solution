@@ -36,8 +36,8 @@ export function AboutContent() {
   const [activeTab, setActiveTab] = useState<Tab>("Facts");
   return <>
     <section className="mx-auto max-w-[1540px] px-5 pb-12 pt-6 sm:px-8 lg:pb-16 lg:pt-9">
-      <div className="relative aspect-[2341/671] min-h-[265px] overflow-hidden rounded-sm bg-sky-100 shadow-sm">
-        <Image src="/pics/about/sf6-equipment-manufacturer-factory.webp" alt="Relations SF6 equipment manufacturing campus and global service facilities" fill priority sizes="100vw" className="object-cover object-center" />
+      <div className="relative aspect-[2341/671] overflow-hidden rounded-sm bg-sky-100 shadow-sm sm:min-h-[220px]">
+        <Image src="/pics/about/sf6-equipment-manufacturer-factory.webp" alt="Relations SF6 equipment manufacturing campus and global service facilities" width={2341} height={671} loading="eager" preload sizes="100vw" className="h-full w-full object-contain sm:object-cover sm:object-center" />
       </div>
     </section>
 
@@ -48,7 +48,7 @@ export function AboutContent() {
         <p className="mt-5">With products and solutions serving customers in more than 75 countries, Relations supports SF6 management across the equipment lifecycle—from leak detection and gas-quality assessment to recovery, treatment and return to service.</p>
         <blockquote className="mt-7 border-l-4 border-[#8bbb32] py-1 pl-6 text-[15px] italic text-slate-500">“Good SF6 management starts with knowing the gas condition, controlling every handling step and keeping unnecessary emissions to a minimum.”<footer className="mt-4 text-right text-xs not-italic text-slate-500">— Company Engineering Team</footer></blockquote>
       </div>
-      <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-slate-100"><Image src="/pics/about/sf6-engineering-team.webp" alt="Relations SF6 engineering and manufacturing team" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" /></div>
+      <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-slate-100"><Image src="/pics/about/sf6-engineering-team.webp" alt="Relations SF6 engineering and manufacturing team" width={1200} height={900} sizes="(min-width: 1024px) 40vw, 100vw" className="h-full w-full object-cover" /></div>
     </section>
 
     <section className="border-y border-slate-200 bg-[#fbfcfd]">
@@ -64,5 +64,5 @@ export function AboutContent() {
 }
 
 function CertificateGrid({ title, folder, prefix }: { title: string; folder: string; prefix: string }) {
-  return <div><h2 className="mb-7 text-center text-2xl font-bold text-[#002c6c] sm:text-3xl">{title}</h2><div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, index) => <div key={index} className="relative aspect-square overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm"><Image src={`/pics/about/${folder}/${prefix}-${index + 1}.webp`} alt={`${title} certificate ${index + 1}`} fill sizes="(min-width: 1024px) 22vw, 45vw" className="object-contain p-2" /></div>)}</div></div>;
+  return <div><h2 className="mb-7 text-center text-2xl font-bold text-[#002c6c] sm:text-3xl">{title}</h2><div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, index) => <div key={index} className="relative aspect-square overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm"><Image src={`/pics/about/${folder}/${prefix}-${index + 1}.webp`} alt={`${title} certificate ${index + 1}`} width={600} height={600} sizes="(min-width: 1024px) 22vw, 45vw" className="h-full w-full object-contain p-2" /></div>)}</div></div>;
 }

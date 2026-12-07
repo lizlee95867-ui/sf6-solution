@@ -28,8 +28,8 @@ export const siteConfig: SiteConfig = {
   site_domain: "https://sf6soultion.com",
   brand: {
     legalName: "SF6 Soultion",
-    logoPath: "/logo.svg",
-    logoUrl: "https://sf6soultion.com/logo.svg",
+    logoPath: "/logo.png",
+    logoUrl: "https://sf6soultion.com/logo.png",
     socialLinks: [],
   },
   contact: {

@@ -22,8 +22,11 @@ export function SearchInput({ defaultValue }: { defaultValue?: string }) {
 
   return (
     <Input
-      type="text"
+      id="posts-search"
+      type="search"
       name="search"
+      autoComplete="off"
+      aria-label="Search posts"
       placeholder="Search posts..."
       defaultValue={defaultValue}
       onChange={(e) => handleSearch(e.target.value)}
