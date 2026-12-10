@@ -8,7 +8,7 @@ const slides = [
   {
     image: "/pics/home/banner/sf6-gas-handling-service-banner.webp",
     alt: "SF6 gas handling services for substations and GIS equipment",
-    eyebrow: "SF6SOULTION.COM",
+    eyebrow: "SF6SOLUTION.COM",
     title: "One SF6 Solution. Every Stage.",
     description:
       "Complete SF6 lifecycle expertise—from leak detection and analysis to recovery, treatment, and controlled refilling.",
@@ -32,7 +32,7 @@ const slides = [
   },
   {
     image: "/pics/home/banner/sf6-company-industrial-park-banner.webp",
-    alt: "SF6 Soultion company industrial park and headquarters",
+    alt: "SF6 Solution company industrial park and headquarters",
   },
 ];
 
